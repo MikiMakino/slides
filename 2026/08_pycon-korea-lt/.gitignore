@@ -1,0 +1,10 @@
+# The original presentation copy remains local and is not published.
+/makino_Python_Park_LT.pptx
+
+# Local and generated files
+.venv/
+__pycache__/
+*.py[cod]
+*.log
+.pytest_cache/
+.mypy_cache/

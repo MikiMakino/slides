@@ -1,0 +1,59 @@
+talks:
+  - id: 2026-02-power-apps-shimin-kaihatsu-08
+    year: 2026
+    month: 2
+    date: "2026-02-28"
+    event: "Power Appsで市民開発したいけぇ #8"
+    organizer: "広島県"
+    event_description: "未来型事務職養成講座卒業生によるアプリ発表会"
+    speaker: "槇野 未来"
+    speaking_time: "17:00-17:20"
+    title: "「いい村は女が元気」Power Platformがひらく、生きる力"
+    summary: "広島で自分らしく働く3人の女性のエピソードと、Excel VBAからPower Platform、コミュニティ参加、DX推進へ進んだ経験を通して、学びが人生の選択肢を広げる力になることを紹介した。"
+    directory: "2026/02_power-apps-shimin-kaihatsu-08"
+    slides: "2026/02_power-apps-shimin-kaihatsu-08/slides/Makino_PowerApps_Hiroshima_20260228.pptx"
+    links:
+      - "https://jpaug-hiroshima.connpass.com/event/382155/"
+
+  - id: 2026-05-nandemo-copilot-82
+    year: 2026
+    month: 5
+    date: "2026-05-27"
+    event: "なんでもCopilot #82"
+    title: "学びを苦行から冒険へ。CWBJ使う人コースで体感した自分をアップデートする楽しさ"
+    summary: "GitHub Copilot CLIによるCLIオープニングからPowerPointの本編へ切り替える登壇。"
+    directory: "2026/05_nandemo-copilot-82"
+    slides: "2026/05_nandemo-copilot-82/slides/Makino_なんでもCopilot_featCWBJ_20260527.pptx"
+    demo: "2026/05_nandemo-copilot-82/demo/cli-opening"
+    links:
+      - "https://nandemo.connpass.com/event/391809/"
+
+  - id: 2026-08-pycon-korea-lt
+    year: 2026
+    month: 8
+    date: "2026-08-15"
+    event: "PyCon Korea 2026"
+    title: "Python Park, Pyxel로 되살려봤어요"
+    summary: "PythonとPyxelで制作した多言語ピクセルアートゲームを操作しながら、PyCon JP 2026の見どころを紹介したLightning Talk。"
+    directory: "2026/08_pycon-korea-lt"
+    slides: "2026/08_pycon-korea-lt/slides/makino_Python_Park_LT.pptx"
+    demo: "2026/08_pycon-korea-lt/demo/python-park"
+    links:
+      - "https://2026.pycon.kr/"
+      - "https://youtu.be/2zNPbMJLyTM"
+      - "https://2026.pycon.jp/"
+
+  - id: 2026-09-woman-ai-update
+    year: 2026
+    month: 9
+    date: "2026-09-12"
+    event: "WOMAN AI UPDATE 2026"
+    speaker: "槇野 未来（CWBJアンバサダー）"
+    session: "【LEARN × UPDATE】非エンジニアもエンジニアも、一人で悩むから、仲間と創るへ―AI時代のスキルアップデート"
+    title: "仲間と楽しむ学びのアップデート"
+    subtitle: "「やらなくちゃ」から「やってみよう」へ"
+    summary: "CWBJの使う人コース、生成AIを使ったものづくり、仲間との学びを通して、学びへの気持ちが「やらなくちゃ」から「やってみよう」へ変化し、LT登壇へつながった経験を紹介した。"
+    directory: "2026/09_woman-ai-update"
+    slides: "2026/09_woman-ai-update/slides/Makino_WOMAN_AI_UPDATE_20260912.pptx"
+    links:
+      - "https://woman-ai-update.jp/archives/program/275"
